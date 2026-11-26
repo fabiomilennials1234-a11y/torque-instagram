@@ -1,13 +1,16 @@
 """Publica um post (carrossel ou imagem única) no Instagram do Torque.
 Uso: python3 publish.py T01 [--dry-run]
-O token é injetado pelo ambiente (Network secret em graph.facebook.com)."""
+Token: Network secret em graph.facebook.com, ou variável de ambiente IG_TOKEN."""
 import glob, json, os, sys, time, urllib.parse, urllib.request
 
 IG = "17841480741786584"  # @torquecrm
 API = "https://graph.facebook.com/v26.0"
 RAW = "https://raw.githubusercontent.com/fabiomilennials1234-a11y/torque-instagram/main/posts"
 
+TOKEN = os.environ.get("IG_TOKEN", "").strip()
+
 def call(path, method="GET", **params):
+    if TOKEN: params["access_token"] = TOKEN
     data = urllib.parse.urlencode(params).encode() if method == "POST" else None
     url = f"{API}/{path}" + ("" if method == "POST" else "?" + urllib.parse.urlencode(params))
     try:
