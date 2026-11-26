@@ -1,0 +1,9 @@
+A Siemens transformou a própria fábrica de eletrônicos em Erlangen, na Alemanha, num laboratório de IA. Com a NVIDIA, colocou mais de 100 algoritmos de IA na produção, na logística, na qualidade e na manutenção.
+
+Os números que a empresa divulgou: até 85% menos esforço de engenharia para preparar a produção de novas placas, até 40% menos tempo para lançar um produto e até 20% de economia no planejamento da produção, com um agente de IA montando cenários de capacidade, material e prazo.
+
+Não precisa ser Siemens para aplicar a mesma lógica. Planejamento, compras e prazo de entrega são decisões que se repetem toda semana, com dados que a sua empresa já tem. Dá para começar com uma decisão, deixar a IA sugerir e uma pessoa aprovar.
+
+Qual decisão da sua fábrica você deixaria uma IA sugerir primeiro? Conta aqui nos comentários.
+
+Fonte: Siemens e NVIDIA, via Manufacturing.net (outubro de 2026).

@@ -1,0 +1,9 @@
+O Centro de Excelência em IA da UFG, unidade da Embrapii, lançou o Ceia Lumi: um modelo de linguagem aberto, feito para o português e gratuito para empresas. Ele tem 4 bilhões de parâmetros e está disponível no Hugging Face.
+
+A proposta é dar às empresas brasileiras uma base em nosso idioma para criar aplicações próprias, com menos dependência de tecnologia estrangeira.
+
+Na indústria e na distribuição, um modelo assim pode servir de base para ler pedidos e e-mails, responder dúvidas técnicas sobre produtos, resumir relatórios de produção e consultar manuais internos.
+
+Você usaria uma IA brasileira na sua operação? Conta aqui nos comentários.
+
+Fonte: Embrapii (9 de novembro de 2026).

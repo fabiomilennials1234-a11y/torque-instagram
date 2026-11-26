@@ -1,0 +1,9 @@
+Uma boa notícia para a indústria brasileira. Segundo o State of Industrial AI Report, da Cisco, 66% das organizações industriais no Brasil já usam IA em operações reais, contra 61% no mundo. E 38% já chegaram a níveis avançados de maturidade e escala, quase o dobro da média mundial, de 20%.
+
+O estudo também mostra que o gargalo mudou. O que trava a escala não é mais o modelo de IA, e sim rede, segurança e integração entre o escritório e o chão de fábrica.
+
+Se 2 em cada 3 indústrias já usam IA, a pergunta deixou de ser "se" e passou a ser "por onde começar".
+
+Sua indústria já está nos 66% ou ainda vai começar? Conta aqui nos comentários.
+
+Fonte: Cisco, State of Industrial AI Report, via TI Inside (abril de 2026).
