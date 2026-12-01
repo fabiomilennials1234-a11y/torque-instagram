@@ -1,0 +1,11 @@
+Extrato de um lado, ERP do outro e alguém conferindo linha por linha. A conciliação bancária ainda toma horas do financeiro em muita fábrica e distribuidora.
+
+Com um agente de IA, a rotina muda. Ele lê o extrato de todos os bancos, cruza cada entrada com pedido, nota e boleto, dá baixa no ERP do que bateu e separa as exceções já com o motivo provável.
+
+O time deixa de conferir tudo e passa a olhar só o que não bateu. E a conciliação deixa de ser tarefa de fechamento para rodar todo dia, com o caixa sempre atualizado.
+
+No Torque, a gente mapeia seus bancos, seu ERP e suas regras, implanta o agente e acompanha o resultado junto com o financeiro.
+
+Quanto tempo o seu financeiro gasta conciliando hoje? Conta aqui e toque no link da bio para falar com um especialista.
+
+#ConciliacaoBancaria #IAnoFinanceiro #AgentesDeIA #IAnaIndustria #AINative

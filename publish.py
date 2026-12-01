@@ -5,7 +5,8 @@ import glob, json, os, sys, time, urllib.parse, urllib.request
 
 IG = "17841480741786584"  # @torquecrm
 API = "https://graph.facebook.com/v26.0"
-RAW = "https://raw.githubusercontent.com/fabiomilennials1234-a11y/torque-instagram/main/posts"
+REF = os.environ.get("IG_REF", "main")  # branch de onde as imagens são servidas
+RAW = f"https://raw.githubusercontent.com/fabiomilennials1234-a11y/torque-instagram/{REF}/posts"
 
 TOKEN = os.environ.get("IG_TOKEN", "").strip()
 
